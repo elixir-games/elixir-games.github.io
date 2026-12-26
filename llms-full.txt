@@ -81,7 +81,8 @@ Hiring process: Apply, then a short playbook task, then a pair interview, then a
 
 ## Policies
 
-- Privacy Policy: https://elixirgames.io/privacy.html (last updated December 11, 2025). It describes what data the games and this website collect, how it is used and shared, and the rights of users.
+- Privacy Policy: https://elixirgames.io/privacy.html (last updated December 26, 2026). It describes what data the games and this website collect, how it is used and shared, and the rights of users.
+- Cookies on this website: the site asks for consent before loading anything optional. The only optional technology is the Meta Pixel (marketing), which loads only after a visitor accepts it. Fonts are self-hosted. Visitors can change their choice with the "Cookie settings" link in every page footer. Details: https://elixirgames.io/privacy.html#cookies
 
 ## Source and tooling
 
