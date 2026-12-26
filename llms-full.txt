@@ -70,7 +70,7 @@ Hiring process: Apply, then a short playbook task, then a pair interview, then a
 - Performance: close other browser tabs, enable hardware acceleration in browser settings, or use the native desktop builds where offered.
 - Controllers: most games support touch controls and keyboard layouts; controller mapping is listed on each game's page.
 - Bugs and refunds: use the contact form at https://elixirgames.io/contact.html or email support@elixirgames.io.
-- Community: Discord https://discord.gg/elixir-games and GitHub issues https://github.com/elixir-games.
+- Community: Discord https://discord.gg/V4Ag4mFrZn and GitHub issues https://github.com/elixir-games.
 
 ## Contact
 
