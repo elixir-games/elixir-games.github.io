@@ -556,6 +556,12 @@ footer {
   padding: 30px 4px 0;
 }
 
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
